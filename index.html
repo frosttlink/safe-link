@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda a identificar mensagens fraudulentas e proteger seus dados na internet.">
+  <title>SafeLink | Segurança Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="header">
+    <a class="logo" href="#inicio" aria-label="SafeLink, página inicial">
+      <span aria-hidden="true">🛡️</span> SafeLink
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#alertas">Sinais de alerta</a>
+      <a href="#protecao">Proteção</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="tag">SEGURANÇA DIGITAL</span>
+        <h1>Sua segurança começa com <span>um clique consciente.</span></h1>
+        <p>Aprenda a reconhecer mensagens suspeitas, identificar links fraudulentos e proteger suas informações pessoais.</p>
+        <a href="#alertas" class="primary-button">Aprender a se proteger <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-illustration" aria-hidden="true">
+        <div class="shield">🛡️</div>
+        <div class="floating-card"><span>✓</span> Navegação segura</div>
+      </div>
+    </section>
+
+    <section class="section" id="alertas">
+      <div class="section-heading">
+        <span class="tag">FIQUE ATENTO</span>
+        <h2>Como identificar uma mensagem suspeita?</h2>
+        <p>Alguns detalhes podem indicar uma tentativa de golpe. Observe os sinais abaixo.</p>
+      </div>
+      <div class="alert-grid">
+        <article class="alert-card">
+          <div class="card-icon" aria-hidden="true">⚠️</div>
+          <h3>Urgência exagerada</h3>
+          <p>Mensagens que dizem que sua conta será bloqueada imediatamente ou que você precisa agir rapidamente.</p>
+          <span class="warning-label">Sinal de alerta</span>
+        </article>
+        <article class="alert-card">
+          <div class="card-icon" aria-hidden="true">🔗</div>
+          <h3>Links desconhecidos</h3>
+          <p>Endereços estranhos, com erros de escrita, domínios diferentes ou nomes que imitam empresas conhecidas.</p>
+          <span class="warning-label">Sinal de alerta</span>
+        </article>
+        <article class="alert-card">
+          <div class="card-icon" aria-hidden="true">🔐</div>
+          <h3>Solicitação de dados</h3>
+          <p>Pedidos inesperados de senhas, códigos de verificação ou informações bancárias.</p>
+          <span class="warning-label">Sinal de alerta</span>
+        </article>
+        <article class="alert-card">
+          <div class="card-icon" aria-hidden="true">🎁</div>
+          <h3>Ofertas boas demais</h3>
+          <p>Prêmios, descontos ou benefícios inesperados que exigem clicar em um link ou fornecer dados.</p>
+          <span class="warning-label">Sinal de alerta</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="example-section">
+      <div class="section-heading">
+        <span class="tag">EXEMPLO PRÁTICO</span>
+        <h2>Você receberia esta mensagem. O que faria?</h2>
+        <p>Observe o exemplo fictício de uma tentativa de phishing.</p>
+      </div>
+      <div class="message-container">
+        <div class="message-header">
+          <span aria-hidden="true">📩</span>
+          <div><strong>Central de Atendimento</strong><small>Mensagem recebida (exemplo fictício)</small></div>
+        </div>
+        <div class="message-body">
+          <span class="danger-label">MENSAGEM SUSPEITA</span>
+          <h3>⚠️ Sua conta será bloqueada!</h3>
+          <p>Identificamos um problema em sua conta. Para evitar o bloqueio imediato, confirme seus dados através do link abaixo.</p>
+          <div class="fake-link">http://exemplo.test/confirmar-dados</div>
+          <p>Você tem apenas 10 minutos para resolver esse problema!</p>
+          <div class="message-warning">
+            <strong>Não clique neste link!</strong>
+            Este é um exemplo fictício de mensagem utilizado para demonstrar sinais de fraude.
+          </div>
+        </div>
+        <div class="message-actions">
+          <button class="secondary-button" id="analyzeBtn" type="button">Analisar mensagem</button>
+        </div>
+        <div id="analysisResult" class="analysis-result" role="status" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <section class="section" id="protecao">
+      <div class="section-heading">
+        <span class="tag">PREVENÇÃO</span>
+        <h2>Como se proteger?</h2>
+        <p>Algumas atitudes simples podem evitar problemas de segurança.</p>
+      </div>
+      <div class="protection-list">
+        <div class="protection-item"><span aria-hidden="true">01</span><div><h3>Confira o remetente</h3><p>Verifique o endereço de e-mail e confirme se ele realmente pertence à organização.</p></div></div>
+        <div class="protection-item"><span aria-hidden="true">02</span><div><h3>Não compartilhe suas senhas</h3><p>Nunca informe senhas ou códigos de autenticação por mensagens.</p></div></div>
+        <div class="protection-item"><span aria-hidden="true">03</span><div><h3>Verifique os links</h3><p>Confira cuidadosamente o endereço antes de acessar qualquer página.</p></div></div>
+        <div class="protection-item"><span aria-hidden="true">04</span><div><h3>Confirme por canais oficiais</h3><p>Entre diretamente no site ou aplicativo oficial da empresa.</p></div></div>
+      </div>
+    </section>
+
+    <section class="check-section" aria-labelledby="quiz-title">
+      <div class="check-content">
+        <span class="tag">TESTE SEU CONHECIMENTO</span>
+        <h2 id="quiz-title">Você sabe identificar um golpe?</h2>
+        <p>Uma mensagem informa que sua conta será bloqueada e exige sua senha através de um link. Qual é a atitude mais segura?</p>
+        <div class="quiz-options">
+          <button class="quiz-option" type="button" data-correct="false">Clicar no link e informar a senha.</button>
+          <button class="quiz-option" type="button" data-correct="true">Ignorar o link e verificar pelos canais oficiais.</button>
+          <button class="quiz-option" type="button" data-correct="false">Encaminhar a mensagem para outras pessoas.</button>
+        </div>
+        <div id="quizFeedback" role="status" aria-live="polite"></div>
+        <button id="resetQuiz" class="reset-button" type="button" hidden>Refazer pergunta</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo"><span aria-hidden="true">🛡️</span> SafeLink</div>
+    <p>Informação e acessibilidade para uma internet mais segura.</p>
+    <small>Projeto educacional de UX e acessibilidade.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
